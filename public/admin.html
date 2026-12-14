@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="id">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
-<title>Admin — Essentia Teknologi</title>
+<title>Admin — Orbis Digital Globals</title>
 <link rel="icon" href="/icon.svg">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#052A30;--acc:#0A7C88;--on:#FFFFFF;--soft:#E3F5F6;--bg:#F5FCFC;--line:#D6EDEF;--muted:#47696E}
+:root{--ink:#101B3D;--acc:#E11D2E;--on:#FFFFFF;--soft:#FFEBEC;--bg:#FFFAFA;--line:#F5E1E3;--muted:#55607A}
 *{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:500 15px/1.5 'Karla',system-ui,sans-serif}
 h1,h2,.num,.bname{font-family:'Fraunces',system-ui,sans-serif;letter-spacing:-.02em;margin:0}h1{font-size:30px;line-height:1.2}h2{font-size:19px}
@@ -90,14 +90,14 @@ form.set input[type=file]{padding:8px;font-weight:500}.bar{display:flex;justify-
 
 <div class="login" id="loginwrap">
   <div class="lleft">
-    <div class="brand"><img src="/icon.svg" alt=""><div><span class="bname">Essentia Teknologi</span><small>ADMIN PANEL</small></div></div>
+    <div class="brand"><img src="/icon.svg" alt=""><div><span class="bname">Orbis Digital Globals</span><small>ADMIN PANEL</small></div></div>
     <div class="lmid"><h2>Operasional toko digital, dalam satu dashboard.</h2><p>Pantau transaksi, atur harga, dan pasang QRIS tanpa pindah aplikasi.</p>
       <ul><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="10" rx="2"/><rect x="13" y="3" width="8" height="6" rx="2"/><rect x="13" y="11" width="8" height="10" rx="2"/><rect x="3" y="15" width="8" height="6" rx="2"/></svg>Omzet dan transaksi bulanan</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg>Cek pembayaran dan ubah status</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 7v10l8 4 8-4V7z"/><path d="M4 7l8 4 8-4M12 11v10"/></svg>Produk, harga, dan pembayaran</li></ul></div>
-    <small>essentiateknologi.com</small>
+    <small>orbisdigitalglobals.com</small>
   </div>
   <div class="lright"><form id="login" class="hard">
     <div><h2>Masuk ke dashboard</h2><small style="color:var(--muted)">Gunakan akun admin yang sudah terdaftar.</small></div>
-    <label>Email <input id="email" type="email" required autocomplete="username" placeholder="nama@essentiateknologi.com"></label>
+    <label>Email <input id="email" type="email" required autocomplete="username" placeholder="nama@orbisdigitalglobals.com"></label>
     <label for="pass">Password</label><div class="pw" style="margin-top:-8px"><input id="pass" type="password" required autocomplete="current-password" placeholder="Masukkan password"><button type="button" id="eye" aria-pressed="false">Lihat</button></div>
     <button class="primary btn">Masuk</button>
     <p id="lmsg" role="alert" style="color:#B42318;margin:0"></p>
@@ -106,7 +106,7 @@ form.set input[type=file]{padding:8px;font-weight:500}.bar{display:flex;justify-
 
 <div class="shell" id="dash" hidden>
   <aside>
-    <div class="sbrand"><img src="/icon.svg" alt=""><div><span class="bname">Essentia Teknologi</span><small>ADMIN</small></div></div>
+    <div class="sbrand"><img src="/icon.svg" alt=""><div><span class="bname">Orbis Digital Globals</span><small>ADMIN</small></div></div>
     <nav aria-label="Menu admin">
       <span>Utama</span><button data-tab="ringkasan"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="10" rx="2"/><rect x="13" y="3" width="8" height="6" rx="2"/><rect x="13" y="11" width="8" height="10" rx="2"/><rect x="3" y="15" width="8" height="6" rx="2"/></svg>Dashboard</button>
       <span>Penjualan</span><button data-tab="pesanan"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg>Transaksi</button><button data-tab="produk"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 7v10l8 4 8-4V7z"/><path d="M4 7l8 4 8-4M12 11v10"/></svg>Produk &amp; Harga</button>
@@ -125,7 +125,7 @@ form.set input[type=file]{padding:8px;font-weight:500}.bar{display:flex;justify-
 <script>
 const URL_ = 'https://kgntlpmmbmqycdkddydp.supabase.co', KEY = 'sb_publishable_V1SWwxxRw8exQKTY74zRKg_I6W7fTZ3';
 const STATUS = ['Menunggu Pembayaran', 'Diproses', 'Berhasil', 'Gagal', 'Dibatalkan'];
-const TITLES = { ringkasan: ['Dashboard', 'Ringkasan transaksi Essentia Teknologi'], pesanan: ['Transaksi', 'Cek pembayaran dan ubah status'], produk: ['Produk & Harga', 'Harga di sini langsung dipakai toko'], pengaturan: ['Pembayaran & Brand', 'QRIS dan kontak yang tampil di toko'] };
+const TITLES = { ringkasan: ['Dashboard', 'Ringkasan transaksi Orbis Digital Globals'], pesanan: ['Transaksi', 'Cek pembayaran dan ubah status'], produk: ['Produk & Harga', 'Harga di sini langsung dipakai toko'], pengaturan: ['Pembayaran & Brand', 'QRIS dan kontak yang tampil di toko'] };
 let editing = false, costs = {}, adding = false;
 const key = p => p.kind + '/' + p.service_id + '/' + p.pid;
 let month = new Date().toLocaleDateString('sv').slice(0, 7);
@@ -149,12 +149,12 @@ async function patch(path, body) {
 function logout() { token = null; sessionStorage.removeItem('vlg.admin'); $('#dash').hidden = true; $('#loginwrap').hidden = false; }
 async function load() {
   try {
-    if (!await call('/rest/v1/rpc/essentia_is_admin', { method: 'POST', body: '{}' })) { logout(); $('#lmsg').textContent = 'Akun ini belum jadi admin.'; return; }
+    if (!await call('/rest/v1/rpc/orbis_is_admin', { method: 'POST', body: '{}' })) { logout(); $('#lmsg').textContent = 'Akun ini belum jadi admin.'; return; }
     const [o, p, s, c] = await Promise.all([
-      call('/rest/v1/essentia_orders?select=*&order=created_at.desc&limit=1000'),
-      call('/rest/v1/essentia_products?select=*&order=service_name,price'),
-      call('/rest/v1/essentia_settings?select=*'),
-      call('/rest/v1/essentia_product_costs?select=*')]);
+      call('/rest/v1/orbis_orders?select=*&order=created_at.desc&limit=1000'),
+      call('/rest/v1/orbis_products?select=*&order=service_name,price'),
+      call('/rest/v1/orbis_settings?select=*'),
+      call('/rest/v1/orbis_product_costs?select=*')]);
     costs = Object.fromEntries(c.map(x => [key(x), x.cost]));
     orders = o; products = p; settings = Object.fromEntries(s.map(x => [x.key, x.value]));
     $('#loginwrap').hidden = true; $('#dash').hidden = false; $('#msg').textContent = ''; render();
@@ -201,7 +201,7 @@ function render() {
         <label class="up" ${locked() ? 'hidden' : ''}>${settings.qris_url ? 'Ganti gambar' : 'Unggah gambar'}<small>PNG, JPG, atau WebP, maks. 2 MB</small><input type="file" id="file" accept="image/png,image/jpeg,image/webp"></label></div></section>
       <section class="box hard"><h2>Toko</h2><p>Kontak yang tampil di toko.</p>
         <fieldset ${locked() ? 'disabled' : ''}><label>Nomor WhatsApp<input id="wa" inputmode="tel" value="${esc(settings.whatsapp)}" placeholder="08xxxxxxxxxx"></label>
-        <label>Email bantuan<input id="mail" type="email" value="${esc(settings.email)}" placeholder="halo@essentiateknologi.com"></label></fieldset></section>
+        <label>Email bantuan<input id="mail" type="email" value="${esc(settings.email)}" placeholder="halo@orbisdigitalglobals.com"></label></fieldset></section>
       <div class="bar">${locked() ? '<button type="button" class="primary btn" id="edit">Edit</button>' : '<button class="primary btn">Simpan</button>'}</div></form>`;
   }
 }
@@ -212,16 +212,16 @@ $('#view').onchange = async e => {
   if (t.id === 'fsvc') { fSvc = t.value; return render(); }
   try {
     if (t.dataset.order) {
-      await patch('/rest/v1/essentia_orders?id=eq.' + encodeURIComponent(t.dataset.order), { status: t.value, done_at: ['Berhasil', 'Gagal', 'Dibatalkan'].includes(t.value) ? new Date().toISOString() : null });
+      await patch('/rest/v1/orbis_orders?id=eq.' + encodeURIComponent(t.dataset.order), { status: t.value, done_at: ['Berhasil', 'Gagal', 'Dibatalkan'].includes(t.value) ? new Date().toISOString() : null });
     } else if (t.dataset.cost) {
       const p = products[t.dataset.cost], n = Number(t.value);
-      if (t.value === '') await call(`/rest/v1/essentia_product_costs?kind=eq.${p.kind}&service_id=eq.${p.service_id}&pid=eq.${p.pid}`, { method: 'DELETE' });
+      if (t.value === '') await call(`/rest/v1/orbis_product_costs?kind=eq.${p.kind}&service_id=eq.${p.service_id}&pid=eq.${p.pid}`, { method: 'DELETE' });
       else if (!(Number.isInteger(n) && n > 0)) throw new Error('Modal harus angka bulat di atas 0.');
-      else await call('/rest/v1/essentia_product_costs', { method: 'POST', body: JSON.stringify({ kind: p.kind, service_id: p.service_id, pid: p.pid, cost: n }), headers: { Prefer: 'resolution=merge-duplicates' } });
+      else await call('/rest/v1/orbis_product_costs', { method: 'POST', body: JSON.stringify({ kind: p.kind, service_id: p.service_id, pid: p.pid, cost: n }), headers: { Prefer: 'resolution=merge-duplicates' } });
     } else if (t.dataset.price || t.dataset.active) {
       const p = products[t.dataset.price ?? t.dataset.active], body = t.dataset.price ? { price: Number(t.value) } : { active: t.checked };
       if ('price' in body && !(Number.isInteger(body.price) && body.price > 0)) throw new Error('Harga harus angka bulat di atas 0.');
-      await patch(`/rest/v1/essentia_products?kind=eq.${p.kind}&service_id=eq.${p.service_id}&pid=eq.${p.pid}`, body);
+      await patch(`/rest/v1/orbis_products?kind=eq.${p.kind}&service_id=eq.${p.service_id}&pid=eq.${p.pid}`, body);
     } else return;
     await load(); $('#msg').textContent = 'Tersimpan.';
   } catch (x) { await load(); $('#msg').textContent = x.message; }
@@ -233,8 +233,8 @@ $('#view').onsubmit = async e => {
       const [kind, service_id] = fSvc.split('/'), price = Number($('#nprice').value), cost = Number($('#ncost').value), name = $('#nname').value.trim();
       if (!name || !(Number.isInteger(price) && price > 0)) throw new Error('Isi nama dan harga jual (angka bulat).');
       const row = { kind, service_id, pid: 'x' + Date.now().toString(36), service_name: products.find(p => p.kind === kind && p.service_id === service_id).service_name, name, price };
-      await call('/rest/v1/essentia_products', { method: 'POST', body: JSON.stringify(row) });
-      if (Number.isInteger(cost) && cost > 0) await call('/rest/v1/essentia_product_costs', { method: 'POST', body: JSON.stringify({ kind, service_id, pid: row.pid, cost }) });
+      await call('/rest/v1/orbis_products', { method: 'POST', body: JSON.stringify(row) });
+      if (Number.isInteger(cost) && cost > 0) await call('/rest/v1/orbis_product_costs', { method: 'POST', body: JSON.stringify({ kind, service_id, pid: row.pid, cost }) });
       adding = false; await load(); $('#msg').textContent = 'Nominal ditambahkan.';
     } catch (x) { $('#msg').textContent = x.message; }
     return;
@@ -243,10 +243,10 @@ $('#view').onsubmit = async e => {
     const file = $('#file').files[0], rows = [{ key: 'whatsapp', value: $('#wa').value.trim() }, { key: 'email', value: $('#mail').value.trim() }];
     if (file) {
       const name = 'qris-' + Date.now() + '.' + file.type.split('/')[1];
-      await call('/storage/v1/object/essentia/' + name, { method: 'POST', body: file, headers: { 'Content-Type': file.type } });
-      rows.push({ key: 'qris_url', value: URL_ + '/storage/v1/object/public/essentia/' + name });
+      await call('/storage/v1/object/orbis/' + name, { method: 'POST', body: file, headers: { 'Content-Type': file.type } });
+      rows.push({ key: 'qris_url', value: URL_ + '/storage/v1/object/public/orbis/' + name });
     }
-    await call('/rest/v1/essentia_settings', { method: 'POST', body: JSON.stringify(rows), headers: { Prefer: 'resolution=merge-duplicates' } });
+    await call('/rest/v1/orbis_settings', { method: 'POST', body: JSON.stringify(rows), headers: { Prefer: 'resolution=merge-duplicates' } });
     editing = false; await load(); $('#msg').textContent = 'Pengaturan disimpan.';
   } catch (x) { $('#msg').textContent = x.message; }
 };

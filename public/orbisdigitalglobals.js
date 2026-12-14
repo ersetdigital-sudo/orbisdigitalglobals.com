@@ -7,10 +7,10 @@
 
 /* Identitas & kontak. Baris yang dikosongkan otomatis disembunyikan. */
 const SITE = {
-  name: 'Essentia Teknologi',
-  first: 'Essentia',
-  second: 'Teknologi',
-  email: 'halo@essentiateknologi.com',
+  name: 'Orbis Digital Globals',
+  first: 'Orbis',
+  second: 'Digital Globals',
+  email: 'halo@orbisdigitalglobals.com',
   hours: 'Setiap hari, 08.00–22.00 WIB',
   phone: '',
   whatsapp: '',
@@ -68,43 +68,43 @@ const GAMES = [
 const PHONE_FIELD = { key: 'phone', label: 'Nomor HP', type: 'phone', placeholder: '0812 3456 7890', help: 'Nomor tujuan, awalan 08 atau +62.' };
 
 const PPOB = [
-  { id: 'pulsa', name: 'Pulsa', group: 'Prabayar', icon: 'pulsa', color: '#0A7C88', ink: '#fff', desc: 'Pulsa untuk nomor operator apa pun.',
+  { id: 'pulsa', name: 'Pulsa', group: 'Prabayar', icon: 'pulsa', color: '#E11D2E', ink: '#fff', desc: 'Pulsa untuk nomor operator apa pun.',
     kw: 'isi pulsa telkomsel indosat xl axis tri smartfren',
     fields: [{ ...PHONE_FIELD, detect: true, operator: true }],
     products: mk('pl', [['Pulsa Rp5.000', 6500], ['Pulsa Rp10.000', 11500], ['Pulsa Rp15.000', 16500], ['Pulsa Rp20.000', 21500, 'Populer'], ['Pulsa Rp25.000', 26500], ['Pulsa Rp30.000', 31500], ['Pulsa Rp50.000', 51500], ['Pulsa Rp75.000', 76500], ['Pulsa Rp100.000', 101500]]) },
-  { id: 'data', name: 'Paket Data', group: 'Prabayar', icon: 'data', color: '#0A7C88', ink: '#fff', desc: 'Paket kuota lintas operator.',
+  { id: 'data', name: 'Paket Data', group: 'Prabayar', icon: 'data', color: '#E11D2E', ink: '#fff', desc: 'Paket kuota lintas operator.',
     kw: 'kuota internet gb paket data',
     fields: [{ ...PHONE_FIELD, detect: true, operator: true }],
     products: mk('dt', [['Data 1 GB / 3 hari', 9500], ['Data 3 GB / 30 hari', 24000], ['Data 6 GB / 30 hari', 42000], ['Data 12 GB / 30 hari', 68000, 'Populer', 72000], ['Data 25 GB / 30 hari', 99000], ['Data 45 GB / 30 hari', 139000]]) },
-  { id: 'pln', name: 'Token PLN', group: 'Prabayar', icon: 'pln', color: '#0A7C88', ink: '#fff', desc: 'Token untuk meteran prabayar.',
+  { id: 'pln', name: 'Token PLN', group: 'Prabayar', icon: 'pln', color: '#E11D2E', ink: '#fff', desc: 'Token untuk meteran prabayar.',
     kw: 'listrik token pln prabayar meteran',
     fields: [{ key: 'meter', label: 'Nomor Meter / ID Pelanggan', digits: true, min: 11, max: 12, placeholder: '12345678901', help: '11–12 digit, tertera di meteran atau struk sebelumnya.' }],
     products: mk('pn', [['Token Rp20.000', 22000], ['Token Rp50.000', 52500], ['Token Rp100.000', 102500, 'Populer', 104000], ['Token Rp200.000', 202500], ['Token Rp500.000', 502500], ['Token Rp1.000.000', 1002500]]) },
-  { id: 'plnpasca', name: 'Tagihan Listrik Pascabayar', short: 'Listrik Pascabayar', group: 'Tagihan', postpaid: true, icon: 'pasca', color: '#0A7C88', ink: '#fff', desc: 'Tagihan PLN bulanan.',
+  { id: 'plnpasca', name: 'Tagihan Listrik Pascabayar', short: 'Listrik Pascabayar', group: 'Tagihan', postpaid: true, icon: 'pasca', color: '#E11D2E', ink: '#fff', desc: 'Tagihan PLN bulanan.',
     kw: 'listrik tagihan pascabayar pln bulanan',
     fields: [{ key: 'idpel', label: 'ID Pelanggan', digits: true, min: 12, max: 12, placeholder: '123456789012', help: '12 digit ID pelanggan PLN.' }] },
-  { id: 'bpjs', name: 'BPJS Kesehatan', group: 'Tagihan', postpaid: true, icon: 'bpjs', color: '#0A7C88', ink: '#fff', desc: 'Iuran JKN keluarga.',
+  { id: 'bpjs', name: 'BPJS Kesehatan', group: 'Tagihan', postpaid: true, icon: 'bpjs', color: '#E11D2E', ink: '#fff', desc: 'Iuran JKN keluarga.',
     kw: 'bpjs kesehatan iuran jkn',
     fields: [
       { key: 'va', label: 'Nomor VA Keluarga', digits: true, min: 11, max: 16, placeholder: '8888801234567890', help: 'Nomor Virtual Account keluarga BPJS.' },
       { key: 'months', label: 'Bayar untuk', type: 'select', options: ['1 bulan', '2 bulan', '3 bulan', '6 bulan', '12 bulan'] }] },
-  { id: 'pdam', name: 'PDAM', group: 'Tagihan', postpaid: true, icon: 'pdam', color: '#0A7C88', ink: '#fff', desc: 'Tagihan air bulanan.',
+  { id: 'pdam', name: 'PDAM', group: 'Tagihan', postpaid: true, icon: 'pdam', color: '#E11D2E', ink: '#fff', desc: 'Tagihan air bulanan.',
     kw: 'air pdam tagihan',
     fields: [
       { key: 'area', label: 'Wilayah PDAM', type: 'select', options: ['Jakarta', 'Bandung', 'Surabaya', 'Semarang', 'Medan', 'Makassar', 'Yogyakarta', 'Denpasar'] },
       { key: 'idpel', label: 'Nomor Pelanggan', digits: true, min: 6, max: 14, placeholder: '1234567', help: 'Tertera di bukti tagihan air.' }] },
-  { id: 'internet', name: 'Internet & TV', group: 'Tagihan', postpaid: true, icon: 'inet', color: '#0A7C88', ink: '#fff', desc: 'WiFi rumah dan TV berlangganan.',
+  { id: 'internet', name: 'Internet & TV', group: 'Tagihan', postpaid: true, icon: 'inet', color: '#E11D2E', ink: '#fff', desc: 'WiFi rumah dan TV berlangganan.',
     kw: 'internet tv kabel wifi indihome biznet myrepublic',
     fields: [
       { key: 'provider', label: 'Penyedia', type: 'select', options: ['IndiHome', 'Biznet Home', 'MyRepublic', 'First Media', 'Oxygen.id'] },
       { key: 'idpel', label: 'Nomor Pelanggan', digits: true, min: 8, max: 14, placeholder: '1234567890', help: 'Tertera di bukti tagihan.' }] },
-  { id: 'ewallet', name: 'Saldo E-Wallet', group: 'Prabayar', icon: 'ewallet', color: '#0A7C88', ink: '#fff', desc: 'Saldo DANA, OVO, GoPay, dan kawan-kawan.',
+  { id: 'ewallet', name: 'Saldo E-Wallet', group: 'Prabayar', icon: 'ewallet', color: '#E11D2E', ink: '#fff', desc: 'Saldo DANA, OVO, GoPay, dan kawan-kawan.',
     kw: 'dompet digital dana ovo gopay shopeepay linkaja saldo',
     fields: [
       { key: 'provider', label: 'E-Wallet', type: 'select', options: ['DANA', 'OVO', 'GoPay', 'ShopeePay', 'LinkAja'] },
       { ...PHONE_FIELD, label: 'Nomor Akun E-Wallet', help: 'Nomor HP yang terdaftar di e-wallet.' }],
     products: mk('ew', [['Saldo Rp20.000', 22000], ['Saldo Rp50.000', 52500, 'Populer'], ['Saldo Rp100.000', 102500], ['Saldo Rp200.000', 202500], ['Saldo Rp500.000', 502500]]) },
-  { id: 'voucher', name: 'Voucher Digital', group: 'Prabayar', icon: 'voucher', color: '#0A7C88', ink: '#fff', desc: 'Kartu hadiah untuk belanja dan hiburan.',
+  { id: 'voucher', name: 'Voucher Digital', group: 'Prabayar', icon: 'voucher', color: '#E11D2E', ink: '#fff', desc: 'Kartu hadiah untuk belanja dan hiburan.',
     kw: 'voucher google play spotify netflix gift card',
     fields: [{ key: 'email', label: 'Email Penerima Voucher', type: 'email', placeholder: 'nama@email.com', help: 'Kode voucher dikirim ke email ini.' }],
     products: mk('vc', [['Google Play Rp50.000', 52500], ['Google Play Rp100.000', 102500, 'Populer'], ['Spotify Premium 1 Bulan', 55000], ['Netflix Gift Card Rp100.000', 105000], ['Voucher Belanja Rp100.000', 101500]]) }
@@ -216,7 +216,7 @@ function ui(name, size) {
 
 function logoMark(size) {
   const s = size || 36;
-  return `<svg class="logo__mark" viewBox="0 0 48 48" width="${s}" height="${s}" aria-hidden="true" focusable="false"><rect x="3" y="3" width="42" height="42" rx="13" fill="#0A7C88"/><path d="M9 17h30v4a5 5 0 0 1-10 0 5 5 0 0 1-10 0 5 5 0 0 1-10 0z" fill="#fff"/><path d="M31 28H18.500v11H31M18.500 33.500h9" fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 10h26l2 7H9z" fill="#fff" opacity=".65"/></svg>`;
+  return `<svg class="logo__mark" viewBox="0 0 48 48" width="${s}" height="${s}" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="21" fill="#E11D2E"/><g fill="none" stroke="#fff" stroke-width="2.600"><circle cx="24" cy="24" r="12"/><ellipse cx="24" cy="24" rx="5" ry="12"/><path d="M12 24h24"/></g><ellipse cx="24" cy="24" rx="22" ry="8" transform="rotate(-24 24 24)" fill="none" stroke="#101B3D" stroke-width="3"/></svg>`;
 }
 
 function logoFull() {
@@ -404,7 +404,7 @@ let QRIS_URL = '';
 async function loadStore() {
   const get = async p => { const r = await fetch(SUPA.url + '/rest/v1/' + p, { headers: { apikey: SUPA.key }, signal: AbortSignal.timeout(4000) }); if (!r.ok) throw new Error(r.status); return r.json(); };
   try {
-    const [prods, sets] = await Promise.all([get('essentia_products?select=kind,service_id,pid,name,price,active&order=price'), get('essentia_settings?select=key,value')]);
+    const [prods, sets] = await Promise.all([get('orbis_products?select=kind,service_id,pid,name,price,active&order=price'), get('orbis_settings?select=key,value')]);
     const map = new Map(prods.map(p => [p.kind + '/' + p.service_id + '/' + p.pid, p]));
     for (const [kind, list] of [['game', GAMES], ['ppob', PPOB]]) for (const svc of list) {
       if (!svc.products) continue;
@@ -425,11 +425,11 @@ const Api = {
     const svc = Catalog.service(p.kind, p.serviceId);
     if (!svc) return Promise.reject(new ApiError('Layanan tidak ditemukan.'));
     for (const f of svc.fields) { const m = validateField(f, p.fields && p.fields[f.key]); if (m) return Promise.reject(new ApiError(m)); }
-    return rpc('essentia_create_order', { p_kind: p.kind, p_service: p.serviceId, p_product: p.productId, p_targets: svc.fields.map(f => ({ label: f.label, value: p.fields[f.key], mask: f.type !== 'select' })) });
+    return rpc('orbis_create_order', { p_kind: p.kind, p_service: p.serviceId, p_product: p.productId, p_targets: svc.fields.map(f => ({ label: f.label, value: p.fields[f.key], mask: f.type !== 'select' })) });
   },
-  getOrder: id => rpc('essentia_get_order', { p_id: String(id) }),
-  payOrder: async id => ({ order: await rpc('essentia_pay_order', { p_id: id }) }),
-  cancelOrder: id => rpc('essentia_cancel_order', { p_id: id })
+  getOrder: id => rpc('orbis_get_order', { p_id: String(id) }),
+  payOrder: async id => ({ order: await rpc('orbis_pay_order', { p_id: id }) }),
+  cancelOrder: id => rpc('orbis_cancel_order', { p_id: id })
 };
 
 
@@ -545,7 +545,7 @@ const SearchIndex = {
     }).filter(x => x.s >= 0).sort((a, b) => a.s - b.s || orderType[a.it.type] - orderType[b.it.type]);
     scored.forEach(x => out.push(x.it));
     const inv = q.toUpperCase();
-    if (/^ESN\w{4,}/i.test(q) && true) out.push({ type: 'Invoice', label: 'Cari invoice ' + inv, sub: 'Buka halaman Pesanan', href: '#/pesanan?q=' + encodeURIComponent(inv) });
+    if (/^ORB\w{4,}/i.test(q) && true) out.push({ type: 'Invoice', label: 'Cari invoice ' + inv, sub: 'Buka halaman Pesanan', href: '#/pesanan?q=' + encodeURIComponent(inv) });
     return out.slice(0, limit || 8);
   },
   suggestions() {
@@ -626,7 +626,7 @@ const Palette = {
 
 /* script 9 */
 
-/* pages/home.js — Beranda Essentia: hero kuning + kartu bertumpuk, pita harga berjalan, layanan (daftar), game (poster), tiga kartu langkah bertumpuk, alasan, populer, FAQ, ajakan. */
+/* pages/home.js — Beranda Orbis: hero kuning + kartu bertumpuk, pita harga berjalan, layanan (daftar), game (poster), tiga kartu langkah bertumpuk, alasan, populer, FAQ, ajakan. */
 const minPrice = s => (s.products && s.products.length) ? Math.min(...s.products.map(p => p.price)) : 0;
 
 const GLYPHS = {
@@ -650,43 +650,51 @@ function PageHome(view) {
   const main = ['pulsa', 'data', 'pln', 'ewallet'].map(svc);
   const steps = [['Pilih layanan', 'Pulsa, data, token, tagihan, atau game.'], ['Isi nomor atau ID', 'Cek sekali lagi biar nggak salah kirim.'], ['Scan QRIS', 'Tekan Saya Sudah Bayar, simpan nomor invoicenya.'], ['Tunggu diproses', 'Admin cek pembayaranmu, lalu pesananmu diproses.']];
   view.innerHTML = `
-  <section class="es-hero" aria-labelledby="h1">
-    <svg class="es-ombak" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120C180 70 330 200 560 190S980 150 1140 130 1340 70 1440 20V220H0z" fill="#0A7C88" opacity=".16"/><path d="M0 160C200 130 360 220 620 210S1080 200 1220 160 1380 120 1440 100V220H0z" fill="#12A9B4" opacity=".3"/></svg>
-    <div class="wrap es-hero__in">
-    <div class="es-hero__txt">
-      <p class="es-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-2 8 10-13h-7z" fill="#FFC928"/></svg>Konter Pulsa &amp; Top Up Online</p>
-      <h1 id="h1">Semua Kebutuhan Digitalmu, <span><em>Bisa di Sini.</em></span></h1>
-      <p class="es-lead">Isi pulsa, paket data, token listrik, e-wallet, top up game, dan berbagai tagihan lainnya. Harga kelihatan dulu, bayar pakai QRIS.</p>
+  <section class="ob-hero" aria-labelledby="h1"><div class="wrap ob-hero__in">
+    <div class="ob-hero__txt">
+      <p class="ob-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-2 8 10-13h-7z" fill="#FFC928"/></svg>Konter Pulsa &amp; Top Up Online</p>
+      <h1 id="h1">Semua Isi Ulang, <span><em>Cukup di Orbis.</em></span></h1>
+      <p class="ob-lead">Pulsa, paket data, token PLN, e-wallet, tagihan bulanan, sampai diamond game. Harga kelihatan dulu, bayar pakai QRIS.</p>
+      <div class="ob-cta"><a class="ob-btn" href="/isi-ulang">Mulai Transaksi ${ui('arrow', 19)}</a><button type="button" class="ob-btn ob-btn--line" id="ob-all">${ui('grid', 21)}Lihat Semua Layanan</button></div>
     </div>
-    <div class="es-art"><img src="/hero/es-layanan.webp" alt="Layanan Essentia: Pulsa, Paket Data, Token PLN, E-Wallet, Top Up Game, dan Tagihan Lainnya" width="1436" height="1086" fetchpriority="high"></div>
-    <div class="es-cta"><a class="es-btn" href="/isi-ulang">${ppobIcon('pln', 24)}Mulai Transaksi Sekarang ${ui('arrow', 19)}</a><button type="button" class="es-btn es-btn--line" id="es-all">${ui('grid', 22)}Lihat Semua Layanan</button></div>
+    <div class="ob-stage">
+      <i class="ob-ring" aria-hidden="true"></i><i class="ob-alas" aria-hidden="true"></i>
+      <div class="ob-hp">
+        <div class="ob-hp__top"><i class="ob-hp__island" aria-hidden="true"></i><p>${logoMark(38)}<b>Orbis</b></p><small>Hai, mau isi apa?</small></div>
+        <ul>${main.map(s => `<li><a href="${Catalog.href(s)}"><span>${ppobIcon(s.icon, 30)}</span><b>${s.id === 'ewallet' ? 'E-Wallet' : esc(s.short || s.name)}</b></a></li>`).join('')}
+          <li><a href="/topup"><span>${ui('game', 30)}</span><b>Top Up Game</b></a></li><li><a href="/isi-ulang"><span>${ui('grid', 28)}</span><b>Lainnya</b></a></li></ul>
+      </div>
+      <span class="ob-fly ob-fly--a" aria-hidden="true">${ppobIcon('pln', 40)}</span>
+      <span class="ob-fly ob-fly--b" aria-hidden="true">${ppobIcon('inet', 40)}</span>
+      <span class="ob-fly ob-fly--c" aria-hidden="true">${ui('game', 40)}</span>
+      <span class="ob-fly ob-fly--d" aria-hidden="true">${ppobIcon('ewallet', 40)}</span>
+    </div>
   </div>
-  <ul class="wrap es-feat">
+  <ul class="wrap ob-feat">
     <li>${ui('tag', 34)}<div><b>Harga Jelas</b><small>Terlihat sebelum bayar</small></div></li>
     <li>${ppobIcon('ewallet', 40)}<div><b>Bayar QRIS</b><small>E-wallet &amp; m-banking</small></div></li>
-    <li>${ui('grid', 34)}<div><b>Layanan Lengkap</b><small>Dari kebutuhan harian sampai hiburan</small></div></li>
+    <li>${ui('grid', 34)}<div><b>Layanan Lengkap</b><small>Harian sampai hiburan</small></div></li>
     <li>${ui('help', 34)}<div><b>Ada Bantuan</b><small>Setiap hari 08.00–22.00 WIB</small></div></li>
   </ul></section>
 
-  <section class="wrap es-sec" aria-labelledby="h-srv"><header class="es-h"><h2 id="h-srv">Semua layanan</h2></header>
-    <ul class="es-tags">${PPOB.map(s => `<li><a href="${Catalog.href(s)}"><span>${ppobIcon(s.icon, 30)}</span><b>${esc(s.short || s.name)}</b><small>${esc(s.desc)}</small></a></li>`).join('')}</ul></section>
+  <section class="wrap ob-sec" aria-labelledby="h-srv"><header class="ob-h"><h2 id="h-srv">Semua layanan</h2></header>
+    <ul class="ob-srv">${PPOB.map(s => `<li><a href="${Catalog.href(s)}">${ppobIcon(s.icon, 30)}<b>${esc(s.short || s.name)}</b>${ui('chevR', 18)}</a></li>`).join('')}</ul></section>
 
-  <section class="wrap es-sec" aria-labelledby="h-game"><header class="es-h"><h2 id="h-game">Rak game</h2><a href="/topup">Semua game ${ui('arrow', 16)}</a></header>
-    <ul class="es-games">${games8.map(x => `<li><a href="${Catalog.href(x)}"><img src="/games/${x.id}.jpg" alt="" width="128" height="128" loading="lazy"><b>${esc(x.name)}</b><small>mulai ${rp(minPrice(x))}</small></a></li>`).join('')}</ul></section>
+  <section class="wrap ob-sec" aria-labelledby="h-game"><header class="ob-h"><h2 id="h-game">Keliling dunia game</h2><a href="/topup">Semua game ${ui('arrow', 16)}</a></header>
+    <ul class="ob-games" tabindex="0" aria-label="Daftar game, geser ke samping">${games8.map(x => `<li><a href="${Catalog.href(x)}"><img src="/games/${x.id}.jpg" alt="" width="128" height="128" loading="lazy"><b>${esc(x.name)}</b><small>mulai ${rp(minPrice(x))}</small></a></li>`).join('')}</ul></section>
 
-  <section class="es-antri" id="cara" aria-labelledby="h-how"><div class="wrap"><header class="es-h"><h2 id="h-how">Nggak perlu antri lama mikir</h2></header>
-    <ol class="es-nomor">${steps.map((s, i) => `<li><span aria-hidden="true">00${i + 1}</span><h3>${s[0]}</h3><p>${s[1]}</p></li>`).join('')}</ol></div></section>
+  <section class="wrap ob-sec ob-how" id="cara" aria-labelledby="h-how"><header class="ob-h"><h2 id="h-how">Sekali putar, pesanan jalan</h2><p>Empat langkah dari pilih sampai diproses.</p></header>
+    <ol class="ob-steps">${steps.map((s, i) => `<li><span aria-hidden="true">${i + 1}</span><div><h3>${s[0]}</h3><p>${s[1]}</p></div></li>`).join('')}</ol></section>
 
-  <section class="wrap es-sec es-dua">
-    <div class="es-cek" aria-labelledby="h-cek"><h2 id="h-cek">Sudah pesan?</h2><p>Tempel nomor invoice buat lihat statusnya.</p>
-      <form id="es-cek" role="search"><input id="es-q" type="text" aria-label="Nomor invoice" placeholder="Contoh: ESN261214…" autocomplete="off" autocapitalize="characters" spellcheck="false"><button type="submit" class="es-btn">Cek pesanan</button></form></div>
-    <div class="es-tanya" aria-labelledby="h-faq"><header class="es-h"><h2 id="h-faq">Yang sering ditanyain</h2><a href="/bantuan">Bantuan ${ui('arrow', 16)}</a></header>
-      <div class="faq">${FAQ.slice(0, 6).map(f => `<details><summary>${esc(f[0])}<span class="faq__pm" aria-hidden="true"></span></summary><p>${esc(f[1])}</p></details>`).join('')}</div></div>
-  </section>`;
-  $('#es-all', view).addEventListener('click', () => $('#h-srv', view).scrollIntoView({ behavior: REDUCED() ? 'auto' : 'smooth', block: 'center' }));
-  $('#es-cek', view).addEventListener('submit', e => {
+  <section class="wrap" aria-labelledby="h-cek"><div class="ob-cek"><h2 id="h-cek">Sudah pesan?</h2><p>Tempel nomor invoice buat lihat statusnya.</p>
+    <form id="ob-cek" role="search"><input id="ob-q" type="text" aria-label="Nomor invoice" placeholder="Contoh: ORB261215…" autocomplete="off" autocapitalize="characters" spellcheck="false"><button type="submit" class="ob-btn">Cek pesanan</button></form></div></section>
+
+  <section class="wrap ob-sec" aria-labelledby="h-faq"><header class="ob-h"><h2 id="h-faq">Yang sering ditanyain</h2><a href="/bantuan">Halaman Bantuan ${ui('arrow', 16)}</a></header>
+    <div class="faq ob-faq">${FAQ.slice(0, 6).map(f => `<details><summary>${esc(f[0])}<span class="faq__pm" aria-hidden="true"></span></summary><p>${esc(f[1])}</p></details>`).join('')}</div></section>`;
+  $('#ob-all', view).addEventListener('click', () => $('#h-srv', view).scrollIntoView({ behavior: REDUCED() ? 'auto' : 'smooth', block: 'center' }));
+  $('#ob-cek', view).addEventListener('submit', e => {
     e.preventDefault();
-    const q = $('#es-q', view).value.trim().replace(/\s+/g, '').toUpperCase();
+    const q = $('#ob-q', view).value.trim().replace(/\s+/g, '').toUpperCase();
     Router.navigate(q ? '/pesanan?q=' + encodeURIComponent(q) : '/pesanan');
   });
   return revealOnScroll(view);
@@ -695,7 +703,7 @@ function PageHome(view) {
 /* Elemen muncul saat masuk layar. Kelas dipasang lewat JS, jadi tanpa JS semuanya tetap terlihat. */
 function revealOnScroll(view) {
   if (REDUCED() || !('IntersectionObserver' in window)) return () => {};
-  const els = $$('.es-h, .es-games li, .es-nomor li, .k-sh, .pbrd li, .k-row, .k-askhead, .k-ask p, .k-stamps li, .k-step, .faq details, .k-cta2', view);
+  const els = $$('.ob-h, .ob-games li, .ob-steps li, .k-sh, .pbrd li, .k-row, .k-askhead, .k-ask p, .k-stamps li, .k-step, .faq details, .k-cta2', view);
   const io = new IntersectionObserver(list => list.filter(e => e.isIntersecting).forEach((e, i) => {
     const el = e.target; io.unobserve(el);
     el.style.animationDelay = Math.min(i, 6) * 70 + 'ms'; el.classList.add('rv-in');
@@ -910,7 +918,7 @@ function PageOrders(view, query) {
       <h1 id="lk-h">Lacak pesananmu.</h1>
       <p class="ph__sub">Tempel nomor invoice dari halaman pesananmu.</p>
       <form class="lookup__form" id="inv-form" role="search" novalidate>
-        <div class="field"><label for="inv-q">Nomor invoice</label><input id="inv-q" type="text" placeholder="Nomor invoice" autocomplete="off" autocapitalize="characters" spellcheck="false" value="${esc(pre)}" aria-describedby="inv-err"><p class="field__hint">Diawali huruf ESN, diikuti angka dan huruf.</p><p class="field__err" id="inv-err" role="alert"></p></div>
+        <div class="field"><label for="inv-q">Nomor invoice</label><input id="inv-q" type="text" placeholder="Nomor invoice" autocomplete="off" autocapitalize="characters" spellcheck="false" value="${esc(pre)}" aria-describedby="inv-err"><p class="field__hint">Diawali huruf ORB, diikuti angka dan huruf.</p><p class="field__err" id="inv-err" role="alert"></p></div>
         <button class="btn btn--accent btn--lg btn--block" type="submit" id="inv-btn">Cek Transaksi</button>
       </form>
       <p class="lookup__note">${ui('info', 16)} Kami tidak menampilkan daftar pesanan di sini, jadi catat nomor invoicenya.</p>
