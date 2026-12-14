@@ -27,8 +27,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="id" className={`${quicksand.variable} ${publicSans.variable}`}>
       <body>
+        <link rel="preload" as="image" href="/hero/ob-orbit.webp" />
         {children}
-        <Script src="/orbisdigitalglobals.js?v=3" strategy="afterInteractive" />
+        <Script src="/orbisdigitalglobals.js?v=4" strategy="afterInteractive" />
       </body>
     </html>
   );

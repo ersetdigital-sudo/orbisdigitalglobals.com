@@ -650,34 +650,24 @@ function PageHome(view) {
   const main = ['pulsa', 'data', 'pln', 'ewallet'].map(svc);
   const steps = [['Pilih layanan', 'Pulsa, data, token, tagihan, atau game.'], ['Isi nomor atau ID', 'Cek sekali lagi biar nggak salah kirim.'], ['Scan QRIS', 'Tekan Saya Sudah Bayar, simpan nomor invoicenya.'], ['Tunggu diproses', 'Admin cek pembayaranmu, lalu pesananmu diproses.']];
   view.innerHTML = `
-  <section class="ob-hero" aria-labelledby="h1"><div class="wrap ob-hero__in">
-    <div class="ob-hero__txt">
-      <p class="ob-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-2 8 10-13h-7z" fill="#FFC928"/></svg>Konter Pulsa &amp; Top Up Online</p>
-      <h1 id="h1">Semua Isi Ulang, <span><em>Cukup di Orbis.</em></span></h1>
-      <p class="ob-lead">Pulsa, paket data, token PLN, e-wallet, tagihan bulanan, sampai diamond game. Harga kelihatan dulu, bayar pakai QRIS.</p>
-      <div class="ob-cta"><a class="ob-btn" href="/isi-ulang">Mulai Transaksi ${ui('arrow', 19)}</a><button type="button" class="ob-btn ob-btn--line" id="ob-all">${ui('grid', 21)}Lihat Semua Layanan</button></div>
+  <section class="ob-hero" aria-labelledby="h1">
+    <svg class="ob-wave" viewBox="0 0 900 800" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="obw" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D50F20"/><stop offset=".55" stop-color="#FF6B76" stop-opacity=".55"/><stop offset="1" stop-color="#FF6B76" stop-opacity="0"/></linearGradient></defs><path d="M900 0C780 90 660 130 560 240S450 520 320 620 90 720 0 800C200 790 430 780 600 690S810 520 900 420z" fill="url(#obw)"/><path d="M900 120C760 190 700 320 620 430S430 640 260 700c210 30 420-30 520-130s90-140 120-170z" fill="url(#obw)" opacity=".55"/></svg>
+    <div class="wrap ob-hero__in">
+      <div class="ob-hero__txt">
+        <p class="ob-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-2 8 10-13h-7z" fill="#E11D2E"/></svg>Pulsa, Tagihan, &amp; Top Up Game</p>
+        <h1 id="h1">Satu Tempat, <br>Banyak Kebutuhan <span><em>Digitalmu.</em></span></h1>
+        <p class="ob-lead">Isi ulang pulsa, bayar tagihan, sampai top up game favorit. Harga kelihatan dulu, bayar pakai QRIS di Orbis.</p>
+        <div class="ob-cta"><a class="ob-btn" href="/isi-ulang">Mulai Transaksi ${ui('arrow', 19)}</a><button type="button" class="ob-btn ob-btn--line" id="ob-all">${ui('grid', 22)}Jelajahi Layanan</button></div>
+      </div>
+      <div class="ob-art"><img src="/hero/ob-orbit.webp" alt="Logo Orbis dikelilingi layanan Isi Ulang Pulsa dan Data, Bayar Tagihan, dan Top Up Game" width="1385" height="1108" fetchpriority="high"></div>
     </div>
-    <div class="ob-stage">
-      <svg class="ob-box" viewBox="0 0 400 300" aria-hidden="true">
-        <ellipse cx="200" cy="262" rx="190" ry="34" fill="#FFC3C9"/><ellipse cx="200" cy="250" rx="190" ry="34" fill="#FFF1F2"/>
-        <path d="M200 66 340 120 200 174 60 120z" fill="#6E0711"/>
-        <path d="M200 40 60 120l50 20 90-46 90 46 50-20z" fill="#FF5A67" opacity=".4"/>
-        <path d="M60 120 200 66 172 36 32 90z" fill="#FF5A67"/><path d="M200 66 340 120 368 90 228 36z" fill="#F0293A"/>
-        <path d="M60 120 200 174V264L60 208z" fill="#E11D2E"/><path d="M200 174 340 120v88L200 264z" fill="#B30C1C"/>
-        <path d="M122 144l28 11v89l-28-11z" fill="#FFC928"/><path d="M250 155l28-11v89l-28 11z" fill="#E5A800"/>
-        <path d="M60 120 200 174 168 204 28 150z" fill="#FF5A67"/><path d="M200 174 340 120 372 150 232 204z" fill="#F0293A"/>
-      </svg>
-      <ul class="ob-pop">${[...main.map(s => [Catalog.href(s), ppobIcon(s.icon, 34), s.id === 'ewallet' ? 'E-Wallet' : (s.short || s.name)]), ['/topup', ui('game', 34), 'Top Up Game'], ['/isi-ulang', ui('grid', 32), 'Lainnya']]
-        .map((t, i) => `<li class="ob-t${i + 1}"><a href="${t[0]}">${t[1]}<b>${esc(t[2])}</b></a></li>`).join('')}</ul>
-      <i class="ob-spark ob-spark--a" aria-hidden="true"></i><i class="ob-spark ob-spark--b" aria-hidden="true"></i><i class="ob-spark ob-spark--c" aria-hidden="true"></i>
-    </div>
-  </div>
-  <ul class="wrap ob-feat">
-    <li>${ui('tag', 34)}<div><b>Harga Jelas</b><small>Terlihat sebelum bayar</small></div></li>
-    <li>${ppobIcon('ewallet', 40)}<div><b>Bayar QRIS</b><small>E-wallet &amp; m-banking</small></div></li>
-    <li>${ui('grid', 34)}<div><b>Layanan Lengkap</b><small>Harian sampai hiburan</small></div></li>
-    <li>${ui('help', 34)}<div><b>Ada Bantuan</b><small>Setiap hari 08.00–22.00 WIB</small></div></li>
-  </ul></section>
+    <ul class="wrap ob-feat">
+      <li>${ui('tag', 34)}<div><b>Harga Jelas</b><small>Terlihat sebelum bayar</small></div></li>
+      <li>${ppobIcon('ewallet', 40)}<div><b>Bayar QRIS</b><small>E-wallet &amp; m-banking</small></div></li>
+      <li>${ui('grid', 34)}<div><b>Lengkap &amp; Beragam</b><small>Pulsa, tagihan, hingga top up game</small></div></li>
+      <li>${ui('help', 34)}<div><b>Ada Bantuan</b><small>Setiap hari 08.00–22.00 WIB</small></div></li>
+    </ul>
+  </section>
 
   <section class="wrap ob-sec" aria-labelledby="h-srv"><header class="ob-h"><h2 id="h-srv">Semua layanan</h2></header>
     <ul class="ob-srv">${PPOB.map(s => `<li><a href="${Catalog.href(s)}">${ppobIcon(s.icon, 30)}<b>${esc(s.short || s.name)}</b>${ui('chevR', 18)}</a></li>`).join('')}</ul></section>
@@ -1145,7 +1135,7 @@ function PageNotFound(view) {
     <div class="top__in">${logoFull()}
     <nav class="top__links" aria-label="Navigasi utama">${LINKS.map(l => `<a href="${l[2]}" data-nav="${l[0]}">${l[1]}</a>`).join('')}</nav>
     <div class="top__r"><button type="button" class="top__find" data-open-palette aria-label="Cari layanan atau game (Ctrl+K)">${ui('search', 18)}<span>Cari</span><kbd>Ctrl K</kbd></button>
-      <a class="btn btn--accent btn--sm top__cta" href="/isi-ulang">Mulai Pesan</a>
+      <a class="btn btn--accent btn--sm top__cta" href="/isi-ulang">Mulai Transaksi</a>
       <a class="btn btn--ghost btn--sm top__tx" href="/pesanan">Cek Transaksi</a>
       <details class="mnav"><summary aria-label="Menu"><i></i></summary><nav aria-label="Menu">${[...LINKS, ['help', 'Bantuan', '/bantuan']].map(l => `<a href="${l[2].replace('#', '')}" data-nav="${l[0]}">${l[1]}</a>`).join('')}</nav></details></div></div>`;
   function footer() {
