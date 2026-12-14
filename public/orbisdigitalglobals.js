@@ -216,7 +216,7 @@ function ui(name, size) {
 
 function logoMark(size) {
   const s = size || 36;
-  return `<svg class="logo__mark" viewBox="0 0 48 48" width="${s}" height="${s}" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="21" fill="#E11D2E"/><g fill="none" stroke="#fff" stroke-width="2.600"><circle cx="24" cy="24" r="12"/><ellipse cx="24" cy="24" rx="5" ry="12"/><path d="M12 24h24"/></g><ellipse cx="24" cy="24" rx="22" ry="8" transform="rotate(-24 24 24)" fill="none" stroke="#101B3D" stroke-width="3"/></svg>`;
+  return `<svg class="logo__mark" viewBox="0 0 48 48" width="${s}" height="${s}" aria-hidden="true" focusable="false"><rect x="1" y="1" width="46" height="46" rx="14" fill="#E11D2E"/><path d="M1 30C14 44 36 46 47 34v-1 0 0V33a14 14 0 0 1-14 14H15A14 14 0 0 1 1 33z" fill="#B30C1C"/><circle cx="24" cy="24" r="10.500" fill="none" stroke="#fff" stroke-width="7"/><path d="M6.500 33C3 27 12 18 24 13.500s22-4 22.500 1" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" transform="translate(-1.500 1)"/><circle cx="39.500" cy="10.500" r="4.500" fill="#FFC928"/></svg>`;
 }
 
 function logoFull() {
@@ -658,16 +658,18 @@ function PageHome(view) {
       <div class="ob-cta"><a class="ob-btn" href="/isi-ulang">Mulai Transaksi ${ui('arrow', 19)}</a><button type="button" class="ob-btn ob-btn--line" id="ob-all">${ui('grid', 21)}Lihat Semua Layanan</button></div>
     </div>
     <div class="ob-stage">
-      <i class="ob-ring" aria-hidden="true"></i><i class="ob-alas" aria-hidden="true"></i>
-      <div class="ob-hp">
-        <div class="ob-hp__top"><i class="ob-hp__island" aria-hidden="true"></i><p>${logoMark(38)}<b>Orbis</b></p><small>Hai, mau isi apa?</small></div>
-        <ul>${main.map(s => `<li><a href="${Catalog.href(s)}"><span>${ppobIcon(s.icon, 30)}</span><b>${s.id === 'ewallet' ? 'E-Wallet' : esc(s.short || s.name)}</b></a></li>`).join('')}
-          <li><a href="/topup"><span>${ui('game', 30)}</span><b>Top Up Game</b></a></li><li><a href="/isi-ulang"><span>${ui('grid', 28)}</span><b>Lainnya</b></a></li></ul>
-      </div>
-      <span class="ob-fly ob-fly--a" aria-hidden="true">${ppobIcon('pln', 40)}</span>
-      <span class="ob-fly ob-fly--b" aria-hidden="true">${ppobIcon('inet', 40)}</span>
-      <span class="ob-fly ob-fly--c" aria-hidden="true">${ui('game', 40)}</span>
-      <span class="ob-fly ob-fly--d" aria-hidden="true">${ppobIcon('ewallet', 40)}</span>
+      <svg class="ob-box" viewBox="0 0 400 300" aria-hidden="true">
+        <ellipse cx="200" cy="262" rx="190" ry="34" fill="#FFC3C9"/><ellipse cx="200" cy="250" rx="190" ry="34" fill="#FFF1F2"/>
+        <path d="M200 66 340 120 200 174 60 120z" fill="#6E0711"/>
+        <path d="M200 40 60 120l50 20 90-46 90 46 50-20z" fill="#FF5A67" opacity=".4"/>
+        <path d="M60 120 200 66 172 36 32 90z" fill="#FF5A67"/><path d="M200 66 340 120 368 90 228 36z" fill="#F0293A"/>
+        <path d="M60 120 200 174V264L60 208z" fill="#E11D2E"/><path d="M200 174 340 120v88L200 264z" fill="#B30C1C"/>
+        <path d="M122 144l28 11v89l-28-11z" fill="#FFC928"/><path d="M250 155l28-11v89l-28 11z" fill="#E5A800"/>
+        <path d="M60 120 200 174 168 204 28 150z" fill="#FF5A67"/><path d="M200 174 340 120 372 150 232 204z" fill="#F0293A"/>
+      </svg>
+      <ul class="ob-pop">${[...main.map(s => [Catalog.href(s), ppobIcon(s.icon, 34), s.id === 'ewallet' ? 'E-Wallet' : (s.short || s.name)]), ['/topup', ui('game', 34), 'Top Up Game'], ['/isi-ulang', ui('grid', 32), 'Lainnya']]
+        .map((t, i) => `<li class="ob-t${i + 1}"><a href="${t[0]}">${t[1]}<b>${esc(t[2])}</b></a></li>`).join('')}</ul>
+      <i class="ob-spark ob-spark--a" aria-hidden="true"></i><i class="ob-spark ob-spark--b" aria-hidden="true"></i><i class="ob-spark ob-spark--c" aria-hidden="true"></i>
     </div>
   </div>
   <ul class="wrap ob-feat">

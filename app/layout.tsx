@@ -28,7 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="id" className={`${quicksand.variable} ${publicSans.variable}`}>
       <body>
         {children}
-        <Script src="/orbisdigitalglobals.js?v=2" strategy="afterInteractive" />
+        <Script src="/orbisdigitalglobals.js?v=3" strategy="afterInteractive" />
       </body>
     </html>
   );
