@@ -253,7 +253,9 @@ $('#view').onsubmit = async e => {
 $('#login').onsubmit = async e => {
   e.preventDefault(); token = null; $('#lmsg').textContent = '';
   try {
-    token = (await call('/auth/v1/token?grant_type=password', { method: 'POST', body: JSON.stringify({ email: $('#email').value, password: $('#pass').value.trim() }) })).access_token;
+    const pw = $('#pass').value, masuk = password => call('/auth/v1/token?grant_type=password', { method: 'POST', body: JSON.stringify({ email: $('#email').value, password }) });
+    // apa adanya dulu (password bisa saja memang berspasi), baru tanpa spasi hasil copy-paste
+    token = (await masuk(pw).catch(err => { if (pw === pw.trim()) throw err; return masuk(pw.trim()); })).access_token;
     sessionStorage.setItem('vlg.admin', token); $('#pass').value = ''; load();
   } catch (x) { $('#lmsg').textContent = x.message; }
 };
