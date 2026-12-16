@@ -98,7 +98,7 @@ form.set input[type=file]{padding:8px;font-weight:500}.bar{display:flex;justify-
   <div class="lright"><form id="login" class="hard">
     <div><h2>Masuk ke dashboard</h2><small style="color:var(--muted)">Gunakan akun admin yang sudah terdaftar.</small></div>
     <label>Email <input id="email" type="email" required autocomplete="username" placeholder="nama@orbisdigitalglobals.com"></label>
-    <label for="pass">Password</label><div class="pw" style="margin-top:-8px"><input id="pass" type="password" required autocomplete="current-password" placeholder="Masukkan password"><button type="button" id="eye" aria-pressed="false">Lihat</button></div>
+    <label for="pass">Password</label><div class="pw" style="margin-top:-8px"><input id="pass" type="password" autocapitalize="none" autocorrect="off" spellcheck="false" required autocomplete="current-password" placeholder="Masukkan password"><button type="button" id="eye" aria-pressed="false">Lihat</button></div>
     <button class="primary btn">Masuk</button>
     <p id="lmsg" role="alert" style="color:#B42318;margin:0"></p>
   </form></div>
@@ -253,7 +253,7 @@ $('#view').onsubmit = async e => {
 $('#login').onsubmit = async e => {
   e.preventDefault(); token = null; $('#lmsg').textContent = '';
   try {
-    token = (await call('/auth/v1/token?grant_type=password', { method: 'POST', body: JSON.stringify({ email: $('#email').value, password: $('#pass').value }) })).access_token;
+    token = (await call('/auth/v1/token?grant_type=password', { method: 'POST', body: JSON.stringify({ email: $('#email').value, password: $('#pass').value.trim() }) })).access_token;
     sessionStorage.setItem('vlg.admin', token); $('#pass').value = ''; load();
   } catch (x) { $('#lmsg').textContent = x.message; }
 };
